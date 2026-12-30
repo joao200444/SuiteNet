@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SuiteNet</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<div id="app">
+  <aside id="nav">
+    <div class="brand" id="brand"></div>
+    <nav id="nav-items"></nav>
+    <div class="statuscard" id="nav-proxy">
+      <div class="head"><i class="dot"></i><span id="nav-proxy-title">Proxy parado</span></div>
+      <code id="nav-proxy-addr">—</code>
+      <div class="meta" id="nav-proxy-meta">HTTPS interceptado pela CA local</div>
+    </div>
+  </aside>
+  <main>
+    <header id="topbar">
+      <div class="heading">
+        <h1 id="view-title">Painel</h1>
+        <div id="view-sub"></div>
+      </div>
+      <div class="top-spacer"></div>
+      <button class="cmdk" id="cmdk" type="button"><span id="cmdk-icon"></span><span class="txt">Ir para ou buscar...</span><kbd>Ctrl K</kbd></button>
+      <div class="top-actions">
+        <div class="arm" id="arm">
+          <label class="switch"><input type="checkbox" id="top-intercept"><span class="track"></span><span class="label">Intercept</span></label>
+          <label class="switch"><input type="checkbox" id="top-intercept-resp"><span class="track"></span><span class="label">Respostas</span></label>
+        </div>
+        <button class="btn primary" id="top-browser" type="button">Abrir navegador</button>
+        <button class="btn" id="top-proxy" type="button">Proxy</button>
+      </div>
+    </header>
+    <section id="views"></section>
+  </main>
+</div>
+<div id="toasts"></div>
+<div id="overlay" hidden></div>
+<div id="palette" hidden></div>
+<div id="menu" hidden></div>
+<script src="js/core.js"></script>
+<script src="js/components.js"></script>
+<script src="js/view_dashboard.js"></script>
+<script src="js/view_proxy.js"></script>
+<script src="js/view_target.js"></script>
+<script src="js/view_repeater.js"></script>
+<script src="js/view_intruder.js"></script>
+<script src="js/view_decoder.js"></script>
+<script src="js/view_comparer.js"></script>
+<script src="js/view_scanner.js"></script>
+<script src="js/view_sequencer.js"></script>
+<script src="js/view_active.js"></script>
+<script src="js/view_discovery.js"></script>
+<script src="js/view_engage.js"></script>
+<script src="js/view_collab.js"></script>
+<script src="js/view_siteinfo.js"></script>
+<script src="js/view_settings.js"></script>
+<script src="js/view_logs.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

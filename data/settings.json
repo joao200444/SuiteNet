@@ -1,0 +1,16 @@
+{
+  "listen_host": "127.0.0.1",
+  "listen_port": 8081,
+  "mitm": true,
+  "upstream_verify": false,
+  "strip_accept_encoding": true,
+  "intercept_requests": false,
+  "intercept_responses": false,
+  "intercept_only_scope": false,
+  "scope_include": [],
+  "scope_exclude": [],
+  "tls_passthrough": [],
+  "rules": [],
+  "history_limit": 20000,
+  "upstream_timeout": 30
+}
